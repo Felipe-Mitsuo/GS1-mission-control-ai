@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "temperatura_modulo_c": 39.5,
+    "margem_potencia_pct": 36.0,
+    "link_telemetria": "OK",
+    "drift_oscilador_ns": 18.4,
+    "sincronizacao_constelacao_ms": 1.9,
+    "integridade_l1_pct": 97.2,
+    "integridade_l5_pct": 96.8,
+    "precisao_efemeride_m": 1.1
+  },
+  "atencao_sinal": {
+    "temperatura_modulo_c": 48.0,
+    "margem_potencia_pct": 24.5,
+    "link_telemetria": "DEGRADADO",
+    "drift_oscilador_ns": 46.2,
+    "sincronizacao_constelacao_ms": 7.3,
+    "integridade_l1_pct": 88.0,
+    "integridade_l5_pct": 91.5,
+    "precisao_efemeride_m": 2.9
+  },
+  "critico_relogio": {
+    "temperatura_modulo_c": 59.0,
+    "margem_potencia_pct": 18.0,
+    "link_telemetria": "OK",
+    "drift_oscilador_ns": 91.7,
+    "sincronizacao_constelacao_ms": 13.8,
+    "integridade_l1_pct": 86.5,
+    "integridade_l5_pct": 83.2,
+    "precisao_efemeride_m": 5.8
+  },
+  "critico_potencia_comunicacao": {
+    "temperatura_modulo_c": 67.4,
+    "margem_potencia_pct": 7.5,
+    "link_telemetria": "PERDIDO",
+    "drift_oscilador_ns": 35.0,
+    "sincronizacao_constelacao_ms": 4.2,
+    "integridade_l1_pct": 92.1,
+    "integridade_l5_pct": 90.4,
+    "precisao_efemeride_m": 1.7
+  }
+}
